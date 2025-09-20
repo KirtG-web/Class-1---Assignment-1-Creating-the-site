@@ -1,0 +1,111 @@
+/* Reset margin and padding */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: white;
+  color: black;
+}
+
+/* Header container */
+.my-header-style {
+  position: relative;
+  height: 500px;        
+  overflow: hidden;     
+}
+
+/* Banner image */
+.Real-Estate_header {
+  position: absolute;
+  top: 0;
+  left: -10%;           
+  width: 130%;          
+  height: 500px;        
+  object-fit: cover;
+  object-position: top;
+  z-index: 1;
+}
+
+/* Text on top of the image */
+.header-text {
+  position: absolute;
+  top: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: white;
+  text-align: center;
+  z-index: 10;
+  padding: 20px;
+  max-width: 90%;
+}
+
+/* Header title */
+.header-text h1 {
+  margin-bottom: 5px;
+  font-size: 1.5rem;
+}
+
+/* Navigation */
+.header-text nav {
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.header-text nav a {
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+  font-size: 0.85rem;
+}
+
+.header-text nav a:hover {
+  text-decoration: underline;
+}
+
+/* Paragraph under nav */
+.header-text p {
+  margin-top: 10px;
+  font-size: 0.9rem;
+}
+
+/* Main content padding */
+main {
+  padding: 20px 20px;
+}
+
+/* Main content sections */
+.main-content, .main-content1, .main-content2 {
+  width: 100%;
+  padding: 0 20px;
+  margin-bottom: 25px;
+  box-sizing: border-box;
+}
+
+.main-content h4 {
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+
+.lock-item, .money-item, .clock-item {
+  display: block;
+  margin: 8px 0;
+}
+
+.main-content h5, .main-content1 h5, .main-content2 h5 {
+  margin: 5px 0 10px 0;
+}
+
+.main-content p, .main-content1 p, .main-content2 p {
+  margin: 0;
+  line-height: 1.4;
+}
+
+
+
+
